@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vivi Il Momento Label</title>
-<meta name="description" content="Vivi Il Momento — a label by Damelo. Live in the moment.">
+<meta name="description" content="Vivi Il Momento — a label by Damelo. VIVI 001: Sabor a Disco EP, out Jan 8 on Beatport. Live in the moment.">
 <meta property="og:title" content="Vivi Il Momento Label">
-<meta property="og:description" content="A label by Damelo. Live in the moment.">
+<meta property="og:description" content="VIVI 001 · Sabor a Disco EP by Damelo · Out Jan 8 on Beatport. Pre-order now.">
 <meta property="og:image" content="https://www.viviilmomentolabel.com/assets/og-image.jpg">
 <meta property="og:url" content="https://www.viviilmomentolabel.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -14,82 +14,206 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  /* ===== EDIT YOUR LINKS IN THE HTML BELOW (search for "EDIT") ===== */
-  :root { --bg:#0a0908; --ink:#ece6df; --mut:#a39a91; --cop:#d9a184; --cop2:#b8735a; --line:#1f1a17; }
+  :root { --bg:#0a0908; --ink:#ece6df; --mut:#a39a91; --cop:#d9a184; --cop2:#b8735a; --line:#1f1a17; --card:#12100e; }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
   body { margin: 0; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
   a { color: var(--cop); }
   a:hover { color: #f0c3a8; }
+  img, video { display: block; max-width: 100%; }
   .serif { font-family: "Cormorant Garamond", Georgia, serif; }
   .caps { font-size: 12px; letter-spacing: .3em; text-transform: uppercase; }
+  .muted { color: var(--mut); }
 
   .fur { background-image: linear-gradient(180deg, rgba(10,9,8,.55), rgba(10,9,8,.35) 40%, rgba(10,9,8,.85)), url(assets/fur.jpg); background-size: auto, 600px 600px; }
   .fur-soft { background-image: linear-gradient(180deg, rgba(10,9,8,.86), rgba(10,9,8,.92)), url(assets/fur.jpg); background-size: auto, 600px 600px; }
 
-  header { position: relative; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; border-bottom: 1px solid #2a2420; }
-  .glow { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 46% 34% at 50% 58%, rgba(217,161,132,.16), rgba(217,161,132,0) 70%); }
-  nav { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 28px 5%; }
-  nav .brand { color: var(--cop); }
-  nav .links { display: flex; gap: 28px; }
-  nav .links a { color: var(--ink); text-decoration: none; }
-  .hero { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 30px; padding: 40px 6% 80px; text-align: center; }
-  .hero img { width: 72%; max-width: 780px; height: auto; filter: drop-shadow(0 6px 30px rgba(217,161,132,.18)); }
-  .tagline { margin: 0; font-size: 18px; letter-spacing: .6em; text-transform: uppercase; color: #e6c2ab; padding-left: .6em; }
-  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 30px; border: 1px solid var(--cop2); color: var(--ink); background: transparent; text-decoration: none; font: 500 12px Inter, sans-serif; letter-spacing: .3em; text-transform: uppercase; cursor: pointer; transition: background .2s, color .2s; }
-  .btn:hover { background: var(--cop); color: #140d09; }
+  /* Top announcement bar */
+  .bar { display: block; text-align: center; padding: 11px 5%; background: #1a1210; border-bottom: 1px solid #2e211b; color: #f0d2bf; text-decoration: none; font-size: 11px; letter-spacing: .28em; text-transform: uppercase; }
+  .bar b { color: var(--cop); font-weight: 500; }
+  .bar:hover { background: #22170f; color: #fff; }
 
-  #about { padding: 130px 6%; text-align: center; }
+  header { position: relative; min-height: 92vh; min-height: 92svh; display: flex; flex-direction: column; border-bottom: 1px solid #2a2420; }
+  .glow { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 46% 34% at 50% 52%, rgba(217,161,132,.18), rgba(217,161,132,0) 70%); animation: breathe 6s ease-in-out infinite; }
+  @keyframes breathe { 50% { opacity: .55; } }
+  nav { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 26px 5%; }
+  nav .brand { color: var(--cop); text-decoration: none; }
+  nav .links { display: flex; gap: 28px; flex-wrap: wrap; }
+  nav .links a { color: var(--ink); text-decoration: none; }
+  nav .links a:hover { color: var(--cop); }
+  .hero { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; padding: 30px 6% 70px; text-align: center; }
+  .hero .logo { width: 72%; max-width: 760px; height: auto; filter: drop-shadow(0 6px 30px rgba(217,161,132,.2)); }
+  .tagline { margin: 0; font-size: 18px; letter-spacing: .6em; text-transform: uppercase; color: #e6c2ab; padding-left: .6em; }
+  .ethos { margin: 0; font-size: 12px; letter-spacing: .32em; text-transform: uppercase; color: var(--mut); }
+  .row { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 28px; border: 1px solid var(--cop2); color: var(--ink); background: transparent; text-decoration: none; font: 500 12px Inter, sans-serif; letter-spacing: .3em; text-transform: uppercase; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
+  .btn:hover { background: var(--cop); color: #140d09; border-color: var(--cop); }
+  .btn.solid { background: var(--cop); color: #140d09; border-color: var(--cop); }
+  .btn.solid:hover { background: #f0c3a8; border-color: #f0c3a8; }
+
+  /* Countdown */
+  .count { display: flex; gap: 22px; justify-content: center; margin-top: 6px; }
+  .count div { min-width: 64px; }
+  .count b { display: block; font: 500 40px/1 "Cormorant Garamond", Georgia, serif; color: var(--ink); }
+  .count span { font-size: 10px; letter-spacing: .3em; text-transform: uppercase; color: var(--mut); }
+
+  section { padding: 120px 6%; }
+  .eyebrow { margin: 0 0 14px; color: var(--cop); }
+  h2 { margin: 0; font-weight: 400; font-style: italic; font-size: 44px; line-height: 1.1; color: var(--ink); }
+  h2 em { color: var(--cop); }
+
+  /* Release */
+  #release .wrap { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 64px; align-items: center; }
+  .player { position: relative; aspect-ratio: 1; background: #000; border: 1px solid #2a2420; box-shadow: 0 30px 80px rgba(0,0,0,.6), 0 0 0 1px rgba(217,161,132,.06); }
+  .player video { width: 100%; height: 100%; object-fit: cover; }
+  .now { margin-top: 14px; font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #f0d2bf; }
+  .meta { display: flex; flex-direction: column; gap: 22px; }
+  .meta .artist { margin: 0; font-size: 13px; letter-spacing: .4em; text-transform: uppercase; color: var(--mut); }
+  .tracks { list-style: none; margin: 6px 0 0; padding: 0; border-top: 1px solid var(--line); }
+  .tracks li { border-bottom: 1px solid var(--line); }
+  .tracks button { width: 100%; display: flex; align-items: center; gap: 18px; padding: 18px 4px; background: none; border: 0; color: var(--ink); cursor: pointer; text-align: left; font: 400 22px "Cormorant Garamond", Georgia, serif; }
+  .tracks button:hover, .tracks button[aria-pressed="true"] { color: var(--cop); }
+  .tracks .side { font: 500 11px Inter, sans-serif; letter-spacing: .2em; color: var(--cop); width: 26px; }
+  .tracks .play { margin-left: auto; width: 34px; height: 34px; border: 1px solid #3a2e27; border-radius: 50%; display: grid; place-items: center; font-size: 11px; color: var(--cop); flex: none; }
+  .tracks button[aria-pressed="true"] .play { background: var(--cop); color: #140d09; border-color: var(--cop); }
+  .facts { display: flex; flex-wrap: wrap; gap: 26px 40px; margin: 0; }
+  .facts dt { font-size: 10px; letter-spacing: .3em; text-transform: uppercase; color: var(--mut); margin-bottom: 6px; }
+  .facts dd { margin: 0; font-size: 15px; }
+  .meta .row { justify-content: flex-start; }
+
+  /* Ethos band */
+  #ethos { padding: 110px 6%; text-align: center; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  #ethos p { margin: 0 auto; max-width: 1000px; font-size: 54px; line-height: 1.15; font-style: italic; }
+  #ethos p span { color: var(--cop); }
+
+  /* About */
+  #about { text-align: center; }
   #about .wrap { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 26px; }
-  #about .statement { margin: 0; font-size: 34px; line-height: 1.35; }
+  #about .statement { margin: 0; font-size: 32px; line-height: 1.38; }
   .by { display: flex; align-items: center; gap: 16px; margin-top: 10px; }
   .by img { height: 44px; width: auto; }
 
+  /* Catalog */
+  #catalog { border-top: 1px solid var(--line); }
+  #catalog .wrap { max-width: 1120px; margin: 0 auto; }
+  .head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 40px; }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 28px; }
+  .tile { display: flex; flex-direction: column; gap: 14px; text-decoration: none; color: var(--ink); }
+  .tile .art { position: relative; aspect-ratio: 1; overflow: hidden; border: 1px solid #2a2420; background: #000; }
+  .tile .art img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+  .tile:hover .art img { transform: scale(1.03); }
+  .tile .num { font-size: 11px; letter-spacing: .3em; text-transform: uppercase; color: var(--cop); }
+  .tile .name { font: 400 22px "Cormorant Garamond", Georgia, serif; }
+  .tile.soon .art { background-image: linear-gradient(180deg, rgba(10,9,8,.7), rgba(10,9,8,.88)), url(assets/fur.jpg); background-size: auto, 400px 400px; display: grid; place-items: center; }
+  .tile.soon .art span { font-size: 11px; letter-spacing: .4em; text-transform: uppercase; color: var(--mut); }
+  .tile.soon .name { color: var(--mut); }
+  .badge { position: absolute; top: 12px; left: 12px; padding: 6px 10px; background: rgba(10,9,8,.8); border: 1px solid var(--cop2); font-size: 10px; letter-spacing: .25em; text-transform: uppercase; color: #f0d2bf; }
+
+  /* Contact */
   #contact { padding: 100px 5%; border-top: 1px solid var(--line); }
-  #contact .wrap { max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px; justify-content: space-between; }
+  #contact .wrap { max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px; justify-content: space-between; }
   .col { flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px; }
-  h2 { margin: 0; font-weight: 400; font-style: italic; font-size: 40px; color: var(--cop); }
-  .muted { color: var(--mut); }
+  .col h2 { color: var(--cop); font-size: 40px; }
   .social { display: flex; flex-wrap: wrap; gap: 22px; font-size: 15px; }
   .social a, .email { text-decoration: none; }
   .email { font-size: 18px; }
 
   footer { padding: 34px 5%; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: #8f867d; border-top: 1px solid var(--line); }
 
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .9s ease, transform .9s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } .glow { animation: none; } }
+
+  @media (max-width: 860px) {
+    #release .wrap { grid-template-columns: 1fr; gap: 40px; }
+    .grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
+    #ethos p { font-size: 36px; }
+  }
   @media (max-width: 640px) {
-    .hero img { width: 92%; }
+    .hero .logo { width: 92%; }
     .tagline { font-size: 14px; letter-spacing: .4em; padding-left: .4em; }
-    #about { padding: 90px 7%; }
-    #about .statement { font-size: 26px; }
+    .ethos { font-size: 10px; letter-spacing: .22em; }
+    section { padding: 84px 7%; }
     h2 { font-size: 34px; }
-    nav .links { gap: 20px; }
+    #about .statement { font-size: 25px; }
+    #ethos p { font-size: 30px; }
+    .count { gap: 12px; }
+    .count b { font-size: 32px; }
+    nav .links { gap: 18px; }
   }
 </style>
 </head>
 <body>
 
+<a class="bar" href="https://go.protonradio.com/r/rlwBM27W3q3y8" target="_blank" rel="noopener"><b>VIVI 001</b> · Sabor a Disco EP · Pre-order now — out Jan 8 on Beatport →</a>
+
 <header class="fur">
   <div class="glow"></div>
   <nav aria-label="Main">
-    <span class="caps brand">Vivi · Il · Momento</span>
+    <a class="caps brand" href="#">Vivi · Il · Momento</a>
     <div class="links caps">
+      <a href="#release">Releases</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </div>
   </nav>
   <div class="hero">
-    <img src="assets/logo.png" alt="Vivi Il Momento Label">
+    <img class="logo" src="assets/logo.png" alt="Vivi Il Momento Label">
     <p class="tagline serif">Live in the moment</p>
-    <!-- EDIT: paste your SoundCloud link -->
-    <a class="btn" href="https://soundcloud.com/dameloofc" target="_blank" rel="noopener" style="margin-top:18px">Listen on SoundCloud</a>
+    <p class="ethos">No waiting · No pleasing · No overthinking</p>
+    <div class="count" id="count" aria-label="Countdown to the VIVI 001 release">
+      <div><b id="cd-d">--</b><span>Days</span></div>
+      <div><b id="cd-h">--</b><span>Hours</span></div>
+      <div><b id="cd-m">--</b><span>Min</span></div>
+      <div><b id="cd-s">--</b><span>Sec</span></div>
+    </div>
+    <div class="row">
+      <a class="btn solid" href="https://go.protonradio.com/r/rlwBM27W3q3y8" target="_blank" rel="noopener">Pre-order VIVI 001</a>
+      <a class="btn" href="#release">Listen</a>
+    </div>
   </div>
 </header>
 
-<section id="about">
+<section id="release">
   <div class="wrap">
-    <p class="caps" style="margin:0;color:var(--cop)">About</p>
+    <div class="reveal">
+      <div class="player">
+        <video id="vid" src="assets/vivi001-sabor-a-disco.mp4" poster="assets/vivi001-cover.jpg" playsinline controls preload="metadata"></video>
+      </div>
+      <div class="now" id="now">Now playing · B1 Sabor a Disco</div>
+    </div>
+    <div class="meta reveal">
+      <div>
+        <p class="caps eyebrow">VIVI 001 · Out Jan 8</p>
+        <h2 class="serif">Sabor a <em>Disco</em> EP</h2>
+      </div>
+      <p class="artist">Damelo</p>
+      <ul class="tracks">
+        <li><button type="button" data-src="assets/vivi001-baby-please.mp4" data-label="A1 Baby Please" aria-pressed="false"><span class="side">A1</span>Baby Please<span class="play" aria-hidden="true">▶</span></button></li>
+        <li><button type="button" data-src="assets/vivi001-sabor-a-disco.mp4" data-label="B1 Sabor a Disco" aria-pressed="true"><span class="side">B1</span>Sabor a Disco<span class="play" aria-hidden="true">▶</span></button></li>
+      </ul>
+      <dl class="facts">
+        <div><dt>Release</dt><dd>Fri, Jan 8 2027</dd></div>
+        <div><dt>Store</dt><dd>Beatport exclusive</dd></div>
+        <div><dt>Catalog</dt><dd>VIVI 001</dd></div>
+      </dl>
+      <div class="row">
+        <a class="btn solid" href="https://go.protonradio.com/r/rlwBM27W3q3y8" target="_blank" rel="noopener">Pre-order / Pre-save</a>
+        <a class="btn" href="https://www.beatport.com/release/sabor-a-disco/7836865" target="_blank" rel="noopener">View on Beatport</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ethos" class="fur-soft">
+  <p class="serif reveal">No waiting. No pleasing. <span>No overthinking.</span></p>
+</section>
+
+<section id="about">
+  <div class="wrap reveal">
+    <p class="caps eyebrow" style="margin:0">About</p>
     <p class="statement serif">Vivi Il Momento was a long time coming. Built by Damelo on his own terms, it's a home for music that doesn't wait for anyone's approval. Every release is a moment captured: made in the studio, meant for the dancefloor, and owned by the people who made it.</p>
     <div class="by">
       <span class="caps muted" style="font-size:11px">A label by</span>
@@ -98,23 +222,51 @@
   </div>
 </section>
 
+<section id="catalog">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="caps eyebrow">Catalog</p>
+        <h2 class="serif">The <em>releases</em></h2>
+      </div>
+      <a class="btn" href="https://www.beatport.com/release/sabor-a-disco/7836865" target="_blank" rel="noopener">Beatport</a>
+    </div>
+    <div class="grid">
+      <a class="tile reveal" href="#release">
+        <div class="art"><img src="assets/vivi001-cover.jpg" alt="VIVI 001 Sabor a Disco EP cover" loading="lazy"><span class="badge">Pre-order</span></div>
+        <span class="num">VIVI 001</span>
+        <span class="name">Damelo — Sabor a Disco EP</span>
+      </a>
+      <div class="tile soon reveal">
+        <div class="art"><span>Coming soon</span></div>
+        <span class="num">VIVI 002</span>
+        <span class="name">In the studio</span>
+      </div>
+      <div class="tile soon reveal">
+        <div class="art"><span>Coming soon</span></div>
+        <span class="num">VIVI 003</span>
+        <span class="name">In the studio</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="contact" class="fur-soft">
   <div class="wrap">
     <div class="col">
       <h2 class="serif">Stay in the moment</h2>
-      <p class="muted" style="margin:0;font-size:15px">Be first to hear the first releases.</p>
-      <!-- EDIT: change the email address in this link -->
-      <a class="btn" style="align-self:flex-start;margin-top:8px" href="mailto:hello@viviilmomentolabel.com?subject=Add%20me%20to%20the%20list">Join the list</a>
+      <p class="muted" style="margin:0;font-size:15px">Be first to hear every VIVI release.</p>
+      <a class="btn" style="align-self:flex-start;margin-top:8px" href="mailto:viviilmomentolabel@gmail.com?subject=Add%20me%20to%20the%20list">Join the list</a>
     </div>
     <div class="col">
       <p class="caps muted" style="margin:0;font-size:11px">Contact</p>
-      <!-- EDIT: label email -->
-      <a class="email" href="mailto:hello@viviilmomentolabel.com">hello@viviilmomentolabel.com</a>
+      <a class="email" href="mailto:viviilmomentolabel@gmail.com">viviilmomentolabel@gmail.com</a>
       <p class="caps muted" style="margin:14px 0 0;font-size:11px">Follow</p>
       <div class="social">
-        <!-- EDIT: paste your profile links -->
-        <a href="https://www.instagram.com/damelo_ofc" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.instagram.com/viviilmomentolabel" target="_blank" rel="noopener">Instagram · Vivi</a>
+        <a href="https://www.instagram.com/damelo_ofc" target="_blank" rel="noopener">Instagram · Damelo</a>
         <a href="https://soundcloud.com/dameloofc" target="_blank" rel="noopener">SoundCloud</a>
+        <a href="https://www.beatport.com/release/sabor-a-disco/7836865" target="_blank" rel="noopener">Beatport</a>
       </div>
     </div>
   </div>
@@ -125,5 +277,50 @@
   <span>Live in the moment</span>
 </footer>
 
+<script>
+  // Countdown to release: Fri Jan 8 2027, 00:00 New York time
+  (function () {
+    var target = Date.UTC(2027, 0, 8, 5, 0, 0);
+    var el = { d: document.getElementById('cd-d'), h: document.getElementById('cd-h'), m: document.getElementById('cd-m'), s: document.getElementById('cd-s') };
+    var box = document.getElementById('count');
+    function pad(n) { return (n < 10 ? '0' : '') + n; }
+    function tick() {
+      var left = target - Date.now();
+      if (left <= 0) { box.innerHTML = '<p class="caps" style="margin:0;color:var(--cop)">Out now on Beatport</p>'; return; }
+      var s = Math.floor(left / 1000);
+      el.d.textContent = Math.floor(s / 86400);
+      el.h.textContent = pad(Math.floor(s % 86400 / 3600));
+      el.m.textContent = pad(Math.floor(s % 3600 / 60));
+      el.s.textContent = pad(s % 60);
+      setTimeout(tick, 1000);
+    }
+    tick();
+  })();
+
+  // Track switcher
+  (function () {
+    var vid = document.getElementById('vid'), now = document.getElementById('now');
+    var btns = document.querySelectorAll('.tracks button');
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        btns.forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+        b.setAttribute('aria-pressed', 'true');
+        if (vid.getAttribute('src') !== b.dataset.src) vid.setAttribute('src', b.dataset.src);
+        now.textContent = 'Now playing · ' + b.dataset.label;
+        var p = vid.play(); if (p && p.catch) p.catch(function () {});
+      });
+    });
+  })();
+
+  // Fade sections in on scroll
+  (function () {
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) { items.forEach(function (i) { i.classList.add('in'); }); return; }
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    items.forEach(function (i) { io.observe(i); });
+  })();
+</script>
 </body>
 </html>
